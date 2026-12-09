@@ -102,13 +102,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Nguyễn Hà Anh
+- Mã học viên: 2A202603605
+- Lớp: K5-L3-Track1
+- Nhóm: làm một mình
+- Thành viên nhóm: Nguyễn Hà Anh
+- Repo làm chung của nhóm: làm một mình
+- Sản phẩm AI của nhóm: Trợ lý AI trích xuất, đối chiếu đơn mua hàng (PO) và kiểm lỗi hóa đơn điện tử đầu vào (XML/PDF) cho đại lý kế toán và phòng kế toán doanh nghiệp vừa và nhỏ (SME).
 
 | Nhiệm vụ | File |
 |---|---|
